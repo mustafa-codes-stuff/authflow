@@ -46,7 +46,7 @@ AuthFlow is a scalable, full-stack authentication system designed as a technical
 
 ## Folder Structure
 
-\`\`\`text
+```text
 authflow/
 ├── client/                 # Next.js Frontend
 │   ├── app/                # App Router pages (login, register, dashboard, etc.)
@@ -67,7 +67,7 @@ authflow/
 ├── .env                    # Shared environment variables
 ├── README.md               # Project documentation
 └── DEPLOYMENT.md           # Instructions for local execution and server deployment
-\`\`\`
+```
 
 ## Quick Start & Deployment
 
